@@ -17,4 +17,6 @@ echo 3 1 4 1 5 9 2 6 5 3 5 | python3 main.py
 ▂▁▃▁▄█▁▅▄▂▄
 ```
 
-Why it’s tight: no loops as statements, no slicing tables, one `chr()` offset instead of a literal string, and min/max guarded with `or 1` so flat series still print.
+### Why this is the line
+
+A single expression with two for-clauses; `chr(9601 + k)` instead of a literal block table; and `or 1` guarding a flat series. Total: 145 characters.
